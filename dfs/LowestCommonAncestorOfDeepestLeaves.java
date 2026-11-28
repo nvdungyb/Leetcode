@@ -1,4 +1,4 @@
-package pratice.dfs;
+package dfs;
 
 // https://leetcode.com/problems/lowest-common-ancestor-of-deepest-leaves/description/
 public class LowestCommonAncestorOfDeepestLeaves {

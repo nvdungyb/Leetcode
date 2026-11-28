@@ -1,4 +1,4 @@
-package pratice.sliding_window;
+package sliding_window;
 
 import java.util.HashMap;
 import java.util.Map;

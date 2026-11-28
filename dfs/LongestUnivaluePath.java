@@ -1,4 +1,4 @@
-package pratice.dfs;
+package dfs;
 
 // https://leetcode.com/problems/longest-univalue-path/description/
 public class LongestUnivaluePath {

@@ -1,4 +1,4 @@
-package pratice.arrays;
+package arrays;
 
 // https://leetcode.com/problems/path-with-minimum-effort/description/
 public class MinimumEffortPath {

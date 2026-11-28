@@ -1,4 +1,4 @@
-package pratice.sliding_window;
+package sliding_window;
 
 public class Number_of_substrings {
 

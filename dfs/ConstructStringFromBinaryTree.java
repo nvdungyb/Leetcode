@@ -1,4 +1,4 @@
-package pratice.dfs;
+package dfs;
 
 // https://leetcode.com/problems/construct-string-from-binary-tree/description/?envType=problem-list-v2&envId=depth-first-search
 public class ConstructStringFromBinaryTree {

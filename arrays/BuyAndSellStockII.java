@@ -1,4 +1,4 @@
-package pratice.arrays;
+package arrays;
 
 // https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/description/
 public class BuyAndSellStockII {

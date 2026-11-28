@@ -1,4 +1,4 @@
-package pratice.stack;
+package stack;
 
 import java.util.Stack;
 

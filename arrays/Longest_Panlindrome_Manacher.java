@@ -1,4 +1,4 @@
-package pratice;
+package arrays;
 
 public class Longest_Panlindrome_Manacher {
 	public static String longestPalinDrome(String s) {

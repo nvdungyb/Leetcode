@@ -1,4 +1,4 @@
-package pratice.dfs;
+package dfs;
 
 public class BooleanBinaryTree {
 	public boolean evaluateTree(TreeNode root) {

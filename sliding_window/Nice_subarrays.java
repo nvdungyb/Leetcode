@@ -1,4 +1,4 @@
-package pratice.sliding_window;
+package sliding_window;
 
 // https://leetcode.com/problems/count-number-of-nice-subarrays/
 public class Nice_subarrays {

@@ -1,4 +1,4 @@
-package pratice.union_find;
+package union_find;
 
 // https://leetcode.com/problems/redundant-connection/description/?envType=problem-list-v2&envId=union-find
 public class RedundantConnection {

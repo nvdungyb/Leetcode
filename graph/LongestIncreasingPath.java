@@ -1,4 +1,4 @@
-package pratice.graph;
+package graph;
 
 // https://leetcode.com/problems/longest-increasing-path-in-a-matrix/description/?envType=problem-list-v2&envId=graph
 public class LongestIncreasingPath {

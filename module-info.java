@@ -5,5 +5,5 @@
  * @author acer
  *
  */
-module Samsung_pratice {
+module practices {
 }

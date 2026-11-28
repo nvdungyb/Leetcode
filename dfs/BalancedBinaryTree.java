@@ -1,4 +1,4 @@
-package pratice.dfs;
+package dfs;
 
 public class BalancedBinaryTree {
 	public static boolean isBalanced(TreeNode root) {

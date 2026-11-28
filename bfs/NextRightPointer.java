@@ -1,4 +1,4 @@
-package pratice.bfs;
+package bfs;
 
 import java.util.LinkedList;
 import java.util.Queue;

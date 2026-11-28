@@ -1,4 +1,4 @@
-package pratice.dfs;
+package dfs;
 
 import java.util.Iterator;
 import java.util.List;

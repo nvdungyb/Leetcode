@@ -1,4 +1,4 @@
-package pratice.binary_search;
+package binary_search;
 
 public class FindFirstInSortedArrays {
 	public static void main(String[] args) {

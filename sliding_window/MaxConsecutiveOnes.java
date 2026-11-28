@@ -1,4 +1,4 @@
-package pratice.sliding_window;
+package sliding_window;
 
 // https://leetcode.com/problems/max-consecutive-ones-iii/description/
 public class MaxConsecutiveOnes {

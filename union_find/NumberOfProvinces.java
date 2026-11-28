@@ -1,4 +1,4 @@
-package pratice.union_find;
+package union_find;
 
 // https://leetcode.com/problems/number-of-provinces/?envType=problem-list-v2&envId=union-find
 public class NumberOfProvinces {

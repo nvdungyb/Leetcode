@@ -1,4 +1,4 @@
-package pratice.union_find;
+package union_find;
 
 public class NetworkConnected {
 	public int makeConnected(int n, int[][] connections) {

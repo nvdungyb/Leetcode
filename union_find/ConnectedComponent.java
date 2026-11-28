@@ -1,4 +1,4 @@
-package pratice.union_find;
+package union_find;
 
 import java.util.ArrayList;
 import java.util.Arrays;

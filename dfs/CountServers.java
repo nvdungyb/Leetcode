@@ -1,4 +1,4 @@
-package pratice.dfs;
+package dfs;
 
 public class CountServers {
 	public int countServers(int[][] grid) {

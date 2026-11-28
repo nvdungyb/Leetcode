@@ -1,4 +1,4 @@
-package pratice.dfs;
+package dfs;
 
 // https://leetcode.com/problems/diameter-of-binary-tree/description/
 public class DiameterOfBinaryTree {

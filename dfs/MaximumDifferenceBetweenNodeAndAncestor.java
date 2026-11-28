@@ -1,4 +1,4 @@
-package pratice.dfs;
+package dfs;
 
 // https://leetcode.com/problems/maximum-difference-between-node-and-ancestor/description/?envType=problem-list-v2&envId=depth-first-search
 public class MaximumDifferenceBetweenNodeAndAncestor {

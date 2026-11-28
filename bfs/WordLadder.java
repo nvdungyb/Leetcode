@@ -1,4 +1,4 @@
-package pratice.bfs;
+package bfs;
 
 import java.util.HashMap;
 import java.util.HashSet;

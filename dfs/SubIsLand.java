@@ -1,4 +1,4 @@
-package pratice.dfs;
+package dfs;
 
 public class SubIsLand {
 	public int countSubIslands(int[][] grid1, int[][] grid2) {

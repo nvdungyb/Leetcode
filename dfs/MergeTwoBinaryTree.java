@@ -1,4 +1,4 @@
-package pratice.dfs;
+package dfs;
 
 // https://leetcode.com/problems/merge-two-binary-trees/description/?envType=problem-list-v2&envId=depth-first-search
 public class MergeTwoBinaryTree {

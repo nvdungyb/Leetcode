@@ -1,9 +1,9 @@
-package pratice.bfs;
+package bfs;
 
 import java.util.LinkedList;
 import java.util.Queue;
 
-import pratice.dfs.TreeNode;
+import dfs.TreeNode;
 
 // https://leetcode.com/problems/find-bottom-left-tree-value/description/?envType=problem-list-v2&envId=depth-first-search
 public class BottomLeftValue {

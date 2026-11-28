@@ -1,4 +1,4 @@
-package pratice;
+package arrays;
 
 public class Maximum_Subarray {
 	public static int maxSubArray(int[] nums) {

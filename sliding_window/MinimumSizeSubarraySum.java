@@ -1,4 +1,4 @@
-package pratice.sliding_window;
+package sliding_window;
 
 // https://leetcode.com/problems/minimum-size-subarray-sum/description/
 public class MinimumSizeSubarraySum {

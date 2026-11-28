@@ -1,4 +1,4 @@
-package pratice.union_find;
+package union_find;
 
 // https://leetcode.com/problems/lexicographically-smallest-equivalent-string/?envType=problem-list-v2&envId=union-find
 public class SmallestEquivalentString {

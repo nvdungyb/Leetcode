@@ -1,4 +1,4 @@
-package pratice.arrays;
+package arrays;
 
 // https://leetcode.com/problems/jump-game-ii/description/?envType=problem-list-v2&envId=array
 public class JumpGame {

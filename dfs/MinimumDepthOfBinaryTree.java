@@ -1,4 +1,4 @@
-package pratice.dfs;
+package dfs;
 
 public class MinimumDepthOfBinaryTree {
 	public int minDepth(TreeNode node){

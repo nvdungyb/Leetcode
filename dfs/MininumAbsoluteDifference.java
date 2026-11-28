@@ -1,4 +1,4 @@
-package pratice.dfs;
+package dfs;
 
 // https://leetcode.com/problems/minimum-absolute-difference-in-bst/?envType=problem-list-v2&envId=depth-first-search
 public class MininumAbsoluteDifference {

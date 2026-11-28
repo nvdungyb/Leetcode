@@ -1,4 +1,4 @@
-package pratice.dfs;
+package dfs;
 
 public class TargetSum {
 	public static void main(String[] args) {

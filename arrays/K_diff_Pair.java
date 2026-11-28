@@ -1,4 +1,4 @@
-package pratice.arrays;
+package arrays;
 
 import java.util.Arrays;
 

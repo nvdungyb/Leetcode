@@ -1,4 +1,4 @@
-package pratice.dfs;
+package dfs;
 
 public class BinaryTree {
 	public static TreeNode buildTree(Integer[] arr) {

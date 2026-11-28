@@ -1,4 +1,4 @@
-package pratice.dfs;
+package dfs;
 
 import java.util.HashSet;
 import java.util.Set;
